@@ -1,0 +1,6 @@
+@SimpleOrderSystem.API_HostAddress = http://localhost:5285
+
+GET {{SimpleOrderSystem.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
